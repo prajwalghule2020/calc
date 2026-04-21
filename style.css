@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(180deg, #ffffff, #f8fafc);
+    background-size: 400% 400%;
+    animation: none;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.calculator {
+    width: 320px;
+    background: #ffffff;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid #e2e8f0;
+    border-radius: 24px;
+    padding: 24px;
+    box-shadow: 0 20px 40px -18px rgba(15, 23, 42, 0.25);
+}
+
+.display {
+    min-height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+    word-wrap: break-word;
+    word-break: break-all;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #e2e8f0;
+    margin-bottom: 24px;
+}
+
+.previous-operand {
+    color: rgba(15, 23, 42, 0.5);
+    font-size: 1.2rem;
+    min-height: 24px;
+}
+
+.current-operand {
+    color: #0f172a;
+    font-size: 2.5rem;
+    font-weight: 600;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.btn {
+    border: none;
+    outline: none;
+    background: #f8fafc;
+    color: #0f172a;
+    font-size: 1.2rem;
+    padding: 18px;
+    border-radius: 16px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn:hover {
+    background: #eef2f7;
+    transform: translateY(-2px);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.btn.span-two {
+    grid-column: span 2;
+}
+
+.operator {
+    color: #0369a1;
+    background: #e0f2fe;
+}
+
+.operator:hover {
+    background: #bae6fd;
+}
+
+.equal {
+    background: #0ea5e9;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.equal:hover {
+    background: #0284c7;
+    box-shadow: 0 0 12px rgba(14, 165, 233, 0.35);
+}
